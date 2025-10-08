@@ -52,7 +52,7 @@ public class MovieWatchlist {
                         ratings.put(rateMovie, rate);
                         System.out.println(rateMovie + " rated " + rate + "⭐!");
                     } else {
-                        System.out.println("Movie not found in your watchlist.");
+                        System.out.println("Movie  you not found in your watchlist.");
                     }
                     break;
                 case 4:
