@@ -8,6 +8,19 @@ import java.util.Scanner;
 public class MovieWatchlist {
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
+        // Examples
+        // ArrayList<Transaction> allMyTransactions = new ArrayList<>();
+        // Transaction t1 = new Transaction();
+        // t1.setDescription("Iphone");
+        // t1.setAmount(2.0);
+        // allMyTransactions.add(t1);
+
+
+        // ArrayList<Movie> myMovieList = new ArrayList<>();
+        // Movie myMovie = new Movie("Joker",9.0);
+        // myMovieList.add(myMovie);
+
+
         // Start with an empty watchlist (no sample data)
         ArrayList<String> watchlist = new ArrayList<>();
         HashMap<String, Double> ratings = new HashMap<>();
